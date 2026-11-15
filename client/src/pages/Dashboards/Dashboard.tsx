@@ -9,10 +9,11 @@ import { FileCard } from "../../components/fileCard/fileCard";
 import { AboutEditor } from "../../components/aboutEditor/aboutEditor";
 import { LoginPage } from "../Login/Login";
 import { DashPage, SidebarDashboard } from "../../components/sidebarDashboard/sidebarDashboard";
-import { Package, Image, Upload, CircleInfo } from "pixelarticons/react"
+import { Package, Image, Upload, CircleInfo, University } from "pixelarticons/react"
 import { ModalWrapper } from "../../components/ModalWrapper/ModalWrapper";
 import { CreateProjectModal } from "../../components/modals/Project";
 import { UploadImageModal } from "../../components/modals/Gallery";
+import { SchoolWorkDashPage } from "../../components/schoolWorkDashboard/dashPage";
 
 export interface Project {
     id: string,
@@ -184,6 +185,9 @@ export function Dashboard() {
                             <input type="submit" value="Upload" />
                         </form>
                         {uploads.map((upload) => (<FileCard file={upload} deletionCallback={reloadUploads} key={upload.id} />))}
+                    </DashPage>
+                    <DashPage title="Schoolwork" icon={<University />}>
+                        <SchoolWorkDashPage setModal={setModalContent} setModalOpened={setModalOpened} />
                     </DashPage>
                     <DashPage title="About" icon={<CircleInfo />}>
                         <AboutEditor />

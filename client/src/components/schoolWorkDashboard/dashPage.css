@@ -1,0 +1,26 @@
+.schoolWorkDashPage .actionBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    height: 50px;
+    background-color: var(--bg-light);
+    border: 3px ridge var(--highlight);
+}
+
+.schoolWorkDashPage .actionBar button {
+    height: 35px;
+    margin: 0;
+    border-width: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.1s ease-in;
+}
+
+.schoolWorkDashPage .actionBar button:hover {
+    scale: 1.05;
+    background-color: var(--bg-light);
+}
